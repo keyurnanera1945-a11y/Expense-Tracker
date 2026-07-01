@@ -36,10 +36,18 @@ Expense-Tracker/
 
 ## ▶️ How to Run
 
-1. Download or clone this repository.
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/keyurnanera1945-a11y/Expense-Tracker.git
+   ```
+
 2. Open the project folder.
-3. Double-click `index.html` or open it in your browser.
-4. Start adding your income and expense.
+
+3. Open `index.html` in your preferred web browser.
+
+## 🔗 GitHub Repository
+
+https://github.com/keyurnanera1945-a11y/Expense-Tracker
 
 ## 📌 Future Improvements
 
@@ -52,5 +60,3 @@ Expense-Tracker/
 ## 👨‍💻 Author
 
 **Keyur Nanera**
-
-GitHub: https://github.com/keyurnanera1945-a11y
